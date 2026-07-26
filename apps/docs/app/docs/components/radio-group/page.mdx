@@ -1,0 +1,27 @@
+export const metadata = {
+  title: "Radio Group",
+};
+
+# Radio Group
+
+A set of mutually exclusive radio options, built on Radix UI's RadioGroup primitive. Composed of `RadioGroup` and `RadioGroupItem`.
+
+<ComponentPreview name="radio-group" />
+
+## Usage
+
+```tsx
+import { Label, RadioGroup, RadioGroupItem } from "@ztheme/react";
+
+<RadioGroup defaultValue="comfortable">
+  <RadioGroupItem value="comfortable" id="r1" />
+  <Label htmlFor="r1">Comfortable</Label>
+</RadioGroup>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "value / defaultValue", type: "string" },
+    { prop: "onValueChange", type: "(value: string) => void" },
+]} />

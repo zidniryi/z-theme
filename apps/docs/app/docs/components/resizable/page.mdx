@@ -1,0 +1,28 @@
+export const metadata = {
+  title: "Resizable",
+};
+
+# Resizable
+
+Resizable split-pane panels, built on `react-resizable-panels`.
+
+<ComponentPreview name="resizable" />
+
+## Usage
+
+```tsx
+import { ResizableHandle, ResizablePanel, ResizablePanelGroup } from "@ztheme/react";
+
+<ResizablePanelGroup direction="horizontal">
+  <ResizablePanel defaultSize={50}>One</ResizablePanel>
+  <ResizableHandle withHandle />
+  <ResizablePanel defaultSize={50}>Two</ResizablePanel>
+</ResizablePanelGroup>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "direction", type: "\"horizontal\" | \"vertical\"" },
+    { prop: "defaultSize", type: "number", description: "On ResizablePanel — percentage of the group." },
+]} />

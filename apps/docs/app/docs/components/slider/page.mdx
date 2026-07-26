@@ -1,0 +1,24 @@
+export const metadata = {
+  title: "Slider",
+};
+
+# Slider
+
+An input for selecting a numeric value (or range) along a track, built on Radix UI's Slider primitive.
+
+<ComponentPreview name="slider" />
+
+## Usage
+
+```tsx
+import { Slider } from "@ztheme/react";
+
+<Slider defaultValue={[45]} max={100} step={1} />
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "value / defaultValue", type: "number[]" },
+    { prop: "min / max / step", type: "number" },
+]} />

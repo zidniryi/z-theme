@@ -1,0 +1,24 @@
+export const metadata = {
+  title: "Context Menu",
+};
+
+# Context Menu
+
+A menu triggered by right-click, built on Radix UI's ContextMenu primitive.
+
+<ComponentPreview name="context-menu" />
+
+## Usage
+
+```tsx
+import {
+  ContextMenu, ContextMenuContent, ContextMenuItem, ContextMenuTrigger,
+} from "@ztheme/react";
+
+<ContextMenu>
+  <ContextMenuTrigger>Right click here</ContextMenuTrigger>
+  <ContextMenuContent>
+    <ContextMenuItem>Back</ContextMenuItem>
+  </ContextMenuContent>
+</ContextMenu>
+```

@@ -1,0 +1,36 @@
+export const metadata = {
+  title: "Toast",
+};
+
+# Toast
+
+A brief, non-blocking notification, built on Radix UI's Toast primitive. Call `useToast().toast(...)` from any client component and render `<Toaster />` once near your app root.
+
+<ComponentPreview name="toast" />
+
+## Usage
+
+```tsx
+import { Button, Toaster, useToast } from "@ztheme/react";
+
+function Example() {
+  const { toast } = useToast();
+  return (
+    <Button onClick={() => toast({ title: "Saved", description: "Your changes were saved." })}>
+      Show toast
+    </Button>
+  );
+}
+
+// once, near the root:
+<Toaster />
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "title", type: "ReactNode" },
+    { prop: "description", type: "ReactNode" },
+    { prop: "variant", type: "\"default\" | \"destructive\" | \"success\"", default: "\"default\"" },
+    { prop: "action", type: "ToastActionElement" },
+]} />

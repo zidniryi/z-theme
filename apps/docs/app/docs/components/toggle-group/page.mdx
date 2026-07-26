@@ -1,0 +1,27 @@
+export const metadata = {
+  title: "Toggle Group",
+};
+
+# Toggle Group
+
+A set of two-state toggle buttons that behave as a single/multiple selection group, built on Radix UI's ToggleGroup primitive.
+
+<ComponentPreview name="toggle-group" />
+
+## Usage
+
+```tsx
+import { ToggleGroup, ToggleGroupItem } from "@ztheme/react";
+
+<ToggleGroup type="multiple">
+  <ToggleGroupItem value="bold">B</ToggleGroupItem>
+  <ToggleGroupItem value="italic">I</ToggleGroupItem>
+</ToggleGroup>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "type", type: "\"single\" | \"multiple\"" },
+    { prop: "variant / size", type: "shared with Toggle" },
+]} />

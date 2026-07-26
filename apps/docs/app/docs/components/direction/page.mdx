@@ -1,0 +1,25 @@
+export const metadata = {
+  title: "Direction",
+};
+
+# Direction
+
+Provides a left-to-right or right-to-left reading direction to every Radix-based ZTheme component under it.
+
+<ComponentPreview name="direction" />
+
+## Usage
+
+```tsx
+import { DirectionProvider } from "@ztheme/react";
+
+<DirectionProvider dir="rtl">
+  <YourApp />
+</DirectionProvider>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "dir", type: "\"ltr\" | \"rtl\"" },
+]} />

@@ -1,0 +1,112 @@
+import type { ComponentType } from "react";
+
+import { ButtonDemo, buttonDemoCode } from "./demos/button";
+import { BadgeDemo, badgeDemoCode } from "./demos/badge";
+import { InputDemo, inputDemoCode } from "./demos/input";
+import { TextareaDemo, textareaDemoCode } from "./demos/textarea";
+import { LabelDemo, labelDemoCode } from "./demos/label";
+import { CardDemo, cardDemoCode } from "./demos/card";
+import { AvatarDemo, avatarDemoCode } from "./demos/avatar";
+import { CheckboxDemo, checkboxDemoCode } from "./demos/checkbox";
+import { SwitchDemo, switchDemoCode } from "./demos/switch";
+import { RadioGroupDemo, radioGroupDemoCode } from "./demos/radio-group";
+import { SelectDemo, selectDemoCode } from "./demos/select";
+import { SliderDemo, sliderDemoCode } from "./demos/slider";
+import { SeparatorDemo, separatorDemoCode } from "./demos/separator";
+import { TabsDemo, tabsDemoCode } from "./demos/tabs";
+import { AccordionDemo, accordionDemoCode } from "./demos/accordion";
+import { TableDemo, tableDemoCode } from "./demos/table";
+import { DialogDemo, dialogDemoCode } from "./demos/dialog";
+import { AlertDialogDemo, alertDialogDemoCode } from "./demos/alert-dialog";
+import { PopoverDemo, popoverDemoCode } from "./demos/popover";
+import { TooltipDemo, tooltipDemoCode } from "./demos/tooltip";
+import { DropdownMenuDemo, dropdownMenuDemoCode } from "./demos/dropdown-menu";
+import { CommandDemo, commandDemoCode } from "./demos/command";
+import { AlertDemo, alertDemoCode } from "./demos/alert";
+import { ProgressDemo, progressDemoCode } from "./demos/progress";
+import { SkeletonDemo, skeletonDemoCode } from "./demos/skeleton";
+import { ShimmerDemo, shimmerDemoCode } from "./demos/shimmer";
+import { ToastDemo, toastDemoCode } from "./demos/toast";
+import { BreadcrumbDemo, breadcrumbDemoCode } from "./demos/breadcrumb";
+import { PaginationDemo, paginationDemoCode } from "./demos/pagination";
+import { AspectRatioDemo, aspectRatioDemoCode } from "./demos/aspect-ratio";
+import { CollapsibleDemo, collapsibleDemoCode } from "./demos/collapsible";
+import { ContextMenuDemo, contextMenuDemoCode } from "./demos/context-menu";
+import { HoverCardDemo, hoverCardDemoCode } from "./demos/hover-card";
+import { MenubarDemo, menubarDemoCode } from "./demos/menubar";
+import { NavigationMenuDemo, navigationMenuDemoCode } from "./demos/navigation-menu";
+import { ScrollAreaDemo, scrollAreaDemoCode } from "./demos/scroll-area";
+import { ToggleDemo, toggleDemoCode } from "./demos/toggle";
+import { ToggleGroupDemo, toggleGroupDemoCode } from "./demos/toggle-group";
+import { DirectionDemo, directionDemoCode } from "./demos/direction";
+import { KbdDemo, kbdDemoCode } from "./demos/kbd";
+import { SpinnerDemo, spinnerDemoCode } from "./demos/spinner";
+import { EmptyDemo, emptyDemoCode } from "./demos/empty";
+import { NativeSelectDemo, nativeSelectDemoCode } from "./demos/native-select";
+import { ButtonGroupDemo, buttonGroupDemoCode } from "./demos/button-group";
+import { FieldDemo, fieldDemoCode } from "./demos/field";
+import { InputGroupDemo, inputGroupDemoCode } from "./demos/input-group";
+import { SheetDemo, sheetDemoCode } from "./demos/sheet";
+import { ComboboxDemo, comboboxDemoCode } from "./demos/combobox";
+import { DrawerDemo, drawerDemoCode } from "./demos/drawer";
+import { InputOTPDemo, inputOTPDemoCode } from "./demos/input-otp";
+import { ResizableDemo, resizableDemoCode } from "./demos/resizable";
+
+interface RegistryEntry {
+  demo: ComponentType;
+  code: string;
+}
+
+export const registry: Record<string, RegistryEntry> = {
+  button: { demo: ButtonDemo, code: buttonDemoCode },
+  badge: { demo: BadgeDemo, code: badgeDemoCode },
+  input: { demo: InputDemo, code: inputDemoCode },
+  textarea: { demo: TextareaDemo, code: textareaDemoCode },
+  label: { demo: LabelDemo, code: labelDemoCode },
+  card: { demo: CardDemo, code: cardDemoCode },
+  avatar: { demo: AvatarDemo, code: avatarDemoCode },
+  checkbox: { demo: CheckboxDemo, code: checkboxDemoCode },
+  switch: { demo: SwitchDemo, code: switchDemoCode },
+  "radio-group": { demo: RadioGroupDemo, code: radioGroupDemoCode },
+  select: { demo: SelectDemo, code: selectDemoCode },
+  slider: { demo: SliderDemo, code: sliderDemoCode },
+  separator: { demo: SeparatorDemo, code: separatorDemoCode },
+  tabs: { demo: TabsDemo, code: tabsDemoCode },
+  accordion: { demo: AccordionDemo, code: accordionDemoCode },
+  table: { demo: TableDemo, code: tableDemoCode },
+  dialog: { demo: DialogDemo, code: dialogDemoCode },
+  "alert-dialog": { demo: AlertDialogDemo, code: alertDialogDemoCode },
+  popover: { demo: PopoverDemo, code: popoverDemoCode },
+  tooltip: { demo: TooltipDemo, code: tooltipDemoCode },
+  "dropdown-menu": { demo: DropdownMenuDemo, code: dropdownMenuDemoCode },
+  command: { demo: CommandDemo, code: commandDemoCode },
+  alert: { demo: AlertDemo, code: alertDemoCode },
+  progress: { demo: ProgressDemo, code: progressDemoCode },
+  skeleton: { demo: SkeletonDemo, code: skeletonDemoCode },
+  shimmer: { demo: ShimmerDemo, code: shimmerDemoCode },
+  toast: { demo: ToastDemo, code: toastDemoCode },
+  breadcrumb: { demo: BreadcrumbDemo, code: breadcrumbDemoCode },
+  pagination: { demo: PaginationDemo, code: paginationDemoCode },
+  "aspect-ratio": { demo: AspectRatioDemo, code: aspectRatioDemoCode },
+  collapsible: { demo: CollapsibleDemo, code: collapsibleDemoCode },
+  "context-menu": { demo: ContextMenuDemo, code: contextMenuDemoCode },
+  "hover-card": { demo: HoverCardDemo, code: hoverCardDemoCode },
+  menubar: { demo: MenubarDemo, code: menubarDemoCode },
+  "navigation-menu": { demo: NavigationMenuDemo, code: navigationMenuDemoCode },
+  "scroll-area": { demo: ScrollAreaDemo, code: scrollAreaDemoCode },
+  toggle: { demo: ToggleDemo, code: toggleDemoCode },
+  "toggle-group": { demo: ToggleGroupDemo, code: toggleGroupDemoCode },
+  direction: { demo: DirectionDemo, code: directionDemoCode },
+  kbd: { demo: KbdDemo, code: kbdDemoCode },
+  spinner: { demo: SpinnerDemo, code: spinnerDemoCode },
+  empty: { demo: EmptyDemo, code: emptyDemoCode },
+  "native-select": { demo: NativeSelectDemo, code: nativeSelectDemoCode },
+  "button-group": { demo: ButtonGroupDemo, code: buttonGroupDemoCode },
+  field: { demo: FieldDemo, code: fieldDemoCode },
+  "input-group": { demo: InputGroupDemo, code: inputGroupDemoCode },
+  sheet: { demo: SheetDemo, code: sheetDemoCode },
+  combobox: { demo: ComboboxDemo, code: comboboxDemoCode },
+  drawer: { demo: DrawerDemo, code: drawerDemoCode },
+  "input-otp": { demo: InputOTPDemo, code: inputOTPDemoCode },
+  resizable: { demo: ResizableDemo, code: resizableDemoCode },
+};

@@ -1,0 +1,34 @@
+export const metadata = {
+  title: "Sheet",
+};
+
+# Sheet
+
+A panel that slides in from an edge of the screen, built on Radix UI's Dialog primitive with a `side` variant.
+
+<ComponentPreview name="sheet" />
+
+## Usage
+
+```tsx
+import {
+  Button, Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger,
+} from "@ztheme/react";
+
+<Sheet>
+  <SheetTrigger asChild>
+    <Button variant="outline">Open sheet</Button>
+  </SheetTrigger>
+  <SheetContent side="right">
+    <SheetHeader>
+      <SheetTitle>Edit profile</SheetTitle>
+    </SheetHeader>
+  </SheetContent>
+</Sheet>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "side", type: "\"top\" | \"right\" | \"bottom\" | \"left\"", default: "\"right\"" },
+]} />

@@ -1,0 +1,24 @@
+export const metadata = {
+  title: "Empty",
+};
+
+# Empty
+
+A placeholder for empty states, composed of `Empty`, `EmptyHeader`, `EmptyMedia`, `EmptyTitle`, `EmptyDescription`, and `EmptyContent`.
+
+<ComponentPreview name="empty" />
+
+## Usage
+
+```tsx
+import { Inbox } from "lucide-react";
+import { Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@ztheme/react";
+
+<Empty>
+  <EmptyHeader>
+    <EmptyMedia><Inbox /></EmptyMedia>
+    <EmptyTitle>No messages yet</EmptyTitle>
+    <EmptyDescription>When you receive messages, they'll show up here.</EmptyDescription>
+  </EmptyHeader>
+</Empty>
+```

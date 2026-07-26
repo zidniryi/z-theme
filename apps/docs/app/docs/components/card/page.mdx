@@ -1,0 +1,28 @@
+export const metadata = {
+  title: "Card",
+};
+
+# Card
+
+A container for grouping related content, composed of `Card`, `CardHeader`, `CardTitle`, `CardDescription`, `CardContent`, and `CardFooter`.
+
+<ComponentPreview name="card" />
+
+## Usage
+
+```tsx
+import { Card, CardContent, CardHeader, CardTitle } from "@ztheme/react";
+
+<Card>
+  <CardHeader>
+    <CardTitle>Title</CardTitle>
+  </CardHeader>
+  <CardContent>Content</CardContent>
+</Card>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "...props", type: "React.HTMLAttributes<HTMLDivElement>", description: "Every subcomponent forwards a ref and accepts a className." },
+]} />

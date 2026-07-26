@@ -1,0 +1,40 @@
+export const metadata = {
+  title: "Alert Dialog",
+};
+
+# Alert Dialog
+
+An interruptive dialog that demands a response before continuing — for destructive or high-consequence actions. Built on Radix UI's AlertDialog primitive.
+
+<ComponentPreview name="alert-dialog" />
+
+## Usage
+
+```tsx
+import {
+  AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent,
+  AlertDialogFooter, AlertDialogHeader, AlertDialogTitle, AlertDialogTrigger,
+} from "@ztheme/react";
+
+<AlertDialog>
+  <AlertDialogTrigger asChild>
+    <Button variant="destructive">Delete</Button>
+  </AlertDialogTrigger>
+  <AlertDialogContent>
+    <AlertDialogHeader>
+      <AlertDialogTitle>Are you sure?</AlertDialogTitle>
+    </AlertDialogHeader>
+    <AlertDialogFooter>
+      <AlertDialogCancel>Cancel</AlertDialogCancel>
+      <AlertDialogAction>Continue</AlertDialogAction>
+    </AlertDialogFooter>
+  </AlertDialogContent>
+</AlertDialog>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "open / defaultOpen", type: "boolean" },
+    { prop: "onOpenChange", type: "(open: boolean) => void" },
+]} />

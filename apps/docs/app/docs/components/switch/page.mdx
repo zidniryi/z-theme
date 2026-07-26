@@ -1,0 +1,24 @@
+export const metadata = {
+  title: "Switch",
+};
+
+# Switch
+
+A toggle control for binary settings, built on Radix UI's Switch primitive.
+
+<ComponentPreview name="switch" />
+
+## Usage
+
+```tsx
+import { Switch } from "@ztheme/react";
+
+<Switch id="airplane-mode" />
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "checked", type: "boolean" },
+    { prop: "onCheckedChange", type: "(checked: boolean) => void" },
+]} />

@@ -1,0 +1,29 @@
+export const metadata = {
+  title: "Popover",
+};
+
+# Popover
+
+Displays rich content in a floating panel anchored to a trigger, built on Radix UI's Popover primitive.
+
+<ComponentPreview name="popover" />
+
+## Usage
+
+```tsx
+import { Popover, PopoverContent, PopoverTrigger } from "@ztheme/react";
+
+<Popover>
+  <PopoverTrigger asChild>
+    <Button variant="outline">Open</Button>
+  </PopoverTrigger>
+  <PopoverContent>Content</PopoverContent>
+</Popover>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "align", type: "\"start\" | \"center\" | \"end\"", default: "\"center\"" },
+    { prop: "sideOffset", type: "number", default: "8" },
+]} />

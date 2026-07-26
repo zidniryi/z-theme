@@ -1,0 +1,30 @@
+export const metadata = {
+  title: "Combobox",
+};
+
+# Combobox
+
+A searchable select built by combining `Popover` and `Command` — pick from a filterable list of options.
+
+<ComponentPreview name="combobox" />
+
+## Usage
+
+```tsx
+import { Combobox } from "@ztheme/react";
+
+const options = [
+  { value: "next", label: "Next.js" },
+  { value: "vite", label: "Vite" },
+];
+
+<Combobox options={options} value={value} onValueChange={setValue} placeholder="Select framework..." />
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "options", type: "{ value: string; label: string }[]" },
+    { prop: "value", type: "string" },
+    { prop: "onValueChange", type: "(value: string) => void" },
+]} />

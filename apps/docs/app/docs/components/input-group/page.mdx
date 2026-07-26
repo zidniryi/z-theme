@@ -1,0 +1,21 @@
+export const metadata = {
+  title: "Input Group",
+};
+
+# Input Group
+
+Wraps an input with leading or trailing adornments (icons, buttons, text), composed of `InputGroup` and `InputGroupAddon`.
+
+<ComponentPreview name="input-group" />
+
+## Usage
+
+```tsx
+import { Search } from "lucide-react";
+import { Input, InputGroup, InputGroupAddon } from "@ztheme/react";
+
+<InputGroup>
+  <InputGroupAddon><Search /></InputGroupAddon>
+  <Input placeholder="Search..." />
+</InputGroup>
+```

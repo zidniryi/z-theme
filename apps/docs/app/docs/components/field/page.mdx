@@ -1,0 +1,21 @@
+export const metadata = {
+  title: "Field",
+};
+
+# Field
+
+Form field layout primitives — `Field`, `FieldGroup`, `FieldLabel`, `FieldDescription`, `FieldError`, and `FieldSeparator` — for consistent label/input/help-text spacing.
+
+<ComponentPreview name="field" />
+
+## Usage
+
+```tsx
+import { Field, FieldDescription, FieldLabel, Input } from "@ztheme/react";
+
+<Field>
+  <FieldLabel htmlFor="email">Email</FieldLabel>
+  <Input id="email" type="email" placeholder="you@example.com" />
+  <FieldDescription>We'll never share your email.</FieldDescription>
+</Field>
+```

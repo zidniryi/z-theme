@@ -1,0 +1,26 @@
+export const metadata = {
+  title: "Native Select",
+};
+
+# Native Select
+
+A styled wrapper around the native `<select>` element — lighter weight than the Radix-based Select, ideal for simple forms.
+
+<ComponentPreview name="native-select" />
+
+## Usage
+
+```tsx
+import { NativeSelect } from "@ztheme/react";
+
+<NativeSelect>
+  <option value="apple">Apple</option>
+  <option value="banana">Banana</option>
+</NativeSelect>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "...props", type: "React.SelectHTMLAttributes<HTMLSelectElement>" },
+]} />

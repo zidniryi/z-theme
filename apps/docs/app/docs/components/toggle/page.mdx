@@ -1,0 +1,27 @@
+export const metadata = {
+  title: "Toggle",
+};
+
+# Toggle
+
+A two-state button that can be on or off, built on Radix UI's Toggle primitive.
+
+<ComponentPreview name="toggle" />
+
+## Usage
+
+```tsx
+import { Bold } from "lucide-react";
+import { Toggle } from "@ztheme/react";
+
+<Toggle aria-label="Toggle bold">
+  <Bold className="h-4 w-4" />
+</Toggle>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "variant", type: "\"default\" | \"outline\"", default: "\"default\"" },
+    { prop: "size", type: "\"default\" | \"sm\" | \"lg\"", default: "\"default\"" },
+]} />

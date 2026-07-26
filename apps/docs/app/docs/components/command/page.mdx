@@ -1,0 +1,27 @@
+export const metadata = {
+  title: "Command",
+};
+
+# Command
+
+A fast, composable command menu / search palette, built on `cmdk`. Pair with `CommandDialog` to summon it globally (e.g. with ⌘K).
+
+<ComponentPreview name="command" />
+
+## Usage
+
+```tsx
+import {
+  Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList,
+} from "@ztheme/react";
+
+<Command>
+  <CommandInput placeholder="Type a command..." />
+  <CommandList>
+    <CommandEmpty>No results found.</CommandEmpty>
+    <CommandGroup heading="Suggestions">
+      <CommandItem>Calendar</CommandItem>
+    </CommandGroup>
+  </CommandList>
+</Command>
+```

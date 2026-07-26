@@ -1,0 +1,29 @@
+export const metadata = {
+  title: "Tabs",
+};
+
+# Tabs
+
+A set of layered sections shown one at a time, built on Radix UI's Tabs primitive.
+
+<ComponentPreview name="tabs" />
+
+## Usage
+
+```tsx
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@ztheme/react";
+
+<Tabs defaultValue="account">
+  <TabsList>
+    <TabsTrigger value="account">Account</TabsTrigger>
+  </TabsList>
+  <TabsContent value="account">...</TabsContent>
+</Tabs>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "value / defaultValue", type: "string" },
+    { prop: "onValueChange", type: "(value: string) => void" },
+]} />

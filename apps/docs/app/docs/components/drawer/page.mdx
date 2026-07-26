@@ -1,0 +1,28 @@
+export const metadata = {
+  title: "Drawer",
+};
+
+# Drawer
+
+A mobile-friendly bottom sheet with a drag handle, built on `vaul`.
+
+<ComponentPreview name="drawer" />
+
+## Usage
+
+```tsx
+import {
+  Button, Drawer, DrawerContent, DrawerHeader, DrawerTitle, DrawerTrigger,
+} from "@ztheme/react";
+
+<Drawer>
+  <DrawerTrigger asChild>
+    <Button variant="outline">Open drawer</Button>
+  </DrawerTrigger>
+  <DrawerContent>
+    <DrawerHeader>
+      <DrawerTitle>Move goal</DrawerTitle>
+    </DrawerHeader>
+  </DrawerContent>
+</Drawer>
+```

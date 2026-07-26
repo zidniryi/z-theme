@@ -1,0 +1,31 @@
+export const metadata = {
+  title: "Dialog",
+};
+
+# Dialog
+
+A modal overlay for focused tasks, built on Radix UI's Dialog primitive. Composed of `Dialog`, `DialogTrigger`, `DialogContent`, `DialogHeader`, `DialogFooter`.
+
+<ComponentPreview name="dialog" />
+
+## Usage
+
+```tsx
+import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "@ztheme/react";
+
+<Dialog>
+  <DialogTrigger asChild>
+    <Button>Open</Button>
+  </DialogTrigger>
+  <DialogContent>
+    <DialogTitle>Title</DialogTitle>
+  </DialogContent>
+</Dialog>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "open / defaultOpen", type: "boolean" },
+    { prop: "onOpenChange", type: "(open: boolean) => void" },
+]} />

@@ -1,0 +1,23 @@
+export const metadata = {
+  title: "Progress",
+};
+
+# Progress
+
+Displays completion progress of a task, built on Radix UI's Progress primitive with a gradient fill.
+
+<ComponentPreview name="progress" />
+
+## Usage
+
+```tsx
+import { Progress } from "@ztheme/react";
+
+<Progress value={68} />
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "value", type: "number | null", description: "0–100. `null` renders an indeterminate track." },
+]} />

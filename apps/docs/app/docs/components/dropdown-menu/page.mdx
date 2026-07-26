@@ -1,0 +1,26 @@
+export const metadata = {
+  title: "Dropdown Menu",
+};
+
+# Dropdown Menu
+
+A menu of actions or options displayed from a trigger, built on Radix UI's DropdownMenu primitive.
+
+<ComponentPreview name="dropdown-menu" />
+
+## Usage
+
+```tsx
+import {
+  DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger,
+} from "@ztheme/react";
+
+<DropdownMenu>
+  <DropdownMenuTrigger asChild>
+    <Button variant="outline">Open</Button>
+  </DropdownMenuTrigger>
+  <DropdownMenuContent>
+    <DropdownMenuItem>Profile</DropdownMenuItem>
+  </DropdownMenuContent>
+</DropdownMenu>
+```

@@ -1,0 +1,30 @@
+export const metadata = {
+  title: "Tooltip",
+};
+
+# Tooltip
+
+A short informational popup shown on hover or focus, built on Radix UI's Tooltip primitive. Requires a `TooltipProvider` ancestor (already included in the docs layout).
+
+<ComponentPreview name="tooltip" />
+
+## Usage
+
+```tsx
+import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@ztheme/react";
+
+<TooltipProvider>
+  <Tooltip>
+    <TooltipTrigger asChild>
+      <Button variant="outline">Hover</Button>
+    </TooltipTrigger>
+    <TooltipContent>Add to library</TooltipContent>
+  </Tooltip>
+</TooltipProvider>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "delayDuration", type: "number", default: "700", description: "Set on TooltipProvider." },
+]} />

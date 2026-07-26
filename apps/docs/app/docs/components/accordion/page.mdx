@@ -1,0 +1,29 @@
+export const metadata = {
+  title: "Accordion",
+};
+
+# Accordion
+
+A vertically stacked set of expandable/collapsible sections, built on Radix UI's Accordion primitive.
+
+<ComponentPreview name="accordion" />
+
+## Usage
+
+```tsx
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@ztheme/react";
+
+<Accordion type="single" collapsible>
+  <AccordionItem value="item-1">
+    <AccordionTrigger>Question</AccordionTrigger>
+    <AccordionContent>Answer</AccordionContent>
+  </AccordionItem>
+</Accordion>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "type", type: "\"single\" | \"multiple\"", description: "Whether one or multiple items can be open." },
+    { prop: "collapsible", type: "boolean", description: "Allows closing the open item (type=\"single\" only)." },
+]} />

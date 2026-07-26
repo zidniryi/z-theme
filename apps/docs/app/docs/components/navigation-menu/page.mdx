@@ -1,0 +1,27 @@
+export const metadata = {
+  title: "Navigation Menu",
+};
+
+# Navigation Menu
+
+A collection of links for site navigation, with animated flyout panels, built on Radix UI's NavigationMenu primitive.
+
+<ComponentPreview name="navigation-menu" />
+
+## Usage
+
+```tsx
+import {
+  NavigationMenu, NavigationMenuContent, NavigationMenuItem,
+  NavigationMenuLink, NavigationMenuList, NavigationMenuTrigger,
+} from "@ztheme/react";
+
+<NavigationMenu>
+  <NavigationMenuList>
+    <NavigationMenuItem>
+      <NavigationMenuTrigger>Components</NavigationMenuTrigger>
+      <NavigationMenuContent>...</NavigationMenuContent>
+    </NavigationMenuItem>
+  </NavigationMenuList>
+</NavigationMenu>
+```

@@ -1,0 +1,32 @@
+export const metadata = {
+  title: "Pagination",
+};
+
+# Pagination
+
+Navigation for paged content, composed of `Pagination`, `PaginationContent`, `PaginationItem`, `PaginationLink`, `PaginationPrevious`, and `PaginationNext`.
+
+<ComponentPreview name="pagination" />
+
+## Usage
+
+```tsx
+import {
+  Pagination, PaginationContent, PaginationItem,
+  PaginationLink, PaginationNext, PaginationPrevious,
+} from "@ztheme/react";
+
+<Pagination>
+  <PaginationContent>
+    <PaginationItem><PaginationPrevious href="#" /></PaginationItem>
+    <PaginationItem><PaginationLink href="#" isActive>1</PaginationLink></PaginationItem>
+    <PaginationItem><PaginationNext href="#" /></PaginationItem>
+  </PaginationContent>
+</Pagination>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "isActive", type: "boolean", description: "On PaginationLink — marks the current page." },
+]} />

@@ -1,0 +1,27 @@
+export const metadata = {
+  title: "Hover Card",
+};
+
+# Hover Card
+
+Displays a preview card when hovering a trigger, built on Radix UI's HoverCard primitive.
+
+<ComponentPreview name="hover-card" />
+
+## Usage
+
+```tsx
+import { HoverCard, HoverCardContent, HoverCardTrigger } from "@ztheme/react";
+
+<HoverCard>
+  <HoverCardTrigger>@zidniryi</HoverCardTrigger>
+  <HoverCardContent>Maintainer of ZTheme.</HoverCardContent>
+</HoverCard>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "openDelay", type: "number", default: "700" },
+    { prop: "closeDelay", type: "number", default: "300" },
+]} />

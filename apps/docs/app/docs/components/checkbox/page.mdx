@@ -1,0 +1,24 @@
+export const metadata = {
+  title: "Checkbox",
+};
+
+# Checkbox
+
+A control that allows toggling between checked, unchecked, and indeterminate states. Built on Radix UI's Checkbox primitive.
+
+<ComponentPreview name="checkbox" />
+
+## Usage
+
+```tsx
+import { Checkbox } from "@ztheme/react";
+
+<Checkbox id="terms" defaultChecked />
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "checked", type: "boolean | \"indeterminate\"", description: "Controlled checked state." },
+    { prop: "onCheckedChange", type: "(checked: boolean) => void" },
+]} />

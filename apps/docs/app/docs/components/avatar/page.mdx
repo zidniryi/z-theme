@@ -1,0 +1,20 @@
+export const metadata = {
+  title: "Avatar",
+};
+
+# Avatar
+
+An image element with a graceful fallback, built on Radix UI's Avatar primitive. Composed of `Avatar`, `AvatarImage`, and `AvatarFallback`.
+
+<ComponentPreview name="avatar" />
+
+## Usage
+
+```tsx
+import { Avatar, AvatarFallback, AvatarImage } from "@ztheme/react";
+
+<Avatar>
+  <AvatarImage src="/avatar.png" alt="@user" />
+  <AvatarFallback>ZT</AvatarFallback>
+</Avatar>
+```

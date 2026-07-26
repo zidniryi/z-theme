@@ -1,0 +1,25 @@
+export const metadata = {
+  title: "Aspect Ratio",
+};
+
+# Aspect Ratio
+
+Constrains content to a fixed width/height ratio, built on Radix UI's AspectRatio primitive.
+
+<ComponentPreview name="aspect-ratio" />
+
+## Usage
+
+```tsx
+import { AspectRatio } from "@ztheme/react";
+
+<AspectRatio ratio={16 / 9} className="overflow-hidden rounded-xl bg-muted">
+  <img src="/image.jpg" alt="" className="h-full w-full object-cover" />
+</AspectRatio>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "ratio", type: "number", default: "1", description: "width / height." },
+]} />

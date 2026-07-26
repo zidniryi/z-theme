@@ -1,0 +1,26 @@
+export const metadata = {
+  title: "Alert",
+};
+
+# Alert
+
+A short, static message calling attention to information, built with four variants.
+
+<ComponentPreview name="alert" />
+
+## Usage
+
+```tsx
+import { Alert, AlertDescription, AlertTitle } from "@ztheme/react";
+
+<Alert>
+  <AlertTitle>Heads up!</AlertTitle>
+  <AlertDescription>Description here.</AlertDescription>
+</Alert>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "variant", type: "\"default\" | \"destructive\" | \"success\" | \"warning\"", default: "\"default\"" },
+]} />

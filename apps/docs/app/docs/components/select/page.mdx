@@ -1,0 +1,31 @@
+export const metadata = {
+  title: "Select",
+};
+
+# Select
+
+A styled dropdown select, built on Radix UI's Select primitive. Composed of `Select`, `SelectTrigger`, `SelectValue`, `SelectContent`, and `SelectItem`.
+
+<ComponentPreview name="select" />
+
+## Usage
+
+```tsx
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@ztheme/react";
+
+<Select defaultValue="violet">
+  <SelectTrigger className="w-[200px]">
+    <SelectValue placeholder="Select a color" />
+  </SelectTrigger>
+  <SelectContent>
+    <SelectItem value="violet">Violet</SelectItem>
+  </SelectContent>
+</Select>
+```
+
+## Props
+
+<PropsTable rows={[
+    { prop: "value / defaultValue", type: "string" },
+    { prop: "onValueChange", type: "(value: string) => void" },
+]} />
