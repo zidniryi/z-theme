@@ -10,7 +10,7 @@ import {
   DialogTrigger,
   Input,
   Label,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function DialogDemo() {
   return (
@@ -40,7 +40,7 @@ export function DialogDemo() {
 export const dialogDemoCode = `import {
   Button, Dialog, DialogClose, DialogContent, DialogDescription,
   DialogFooter, DialogHeader, DialogTitle, DialogTrigger, Input, Label,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function Example() {
   return (

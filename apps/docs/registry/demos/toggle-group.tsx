@@ -1,5 +1,5 @@
 import { Bold, Italic, Underline } from "lucide-react";
-import { ToggleGroup, ToggleGroupItem } from "@ztheme/react";
+import { ToggleGroup, ToggleGroupItem } from "@zidniryi/ztheme";
 
 export function ToggleGroupDemo() {
   return (
@@ -18,7 +18,7 @@ export function ToggleGroupDemo() {
 }
 
 export const toggleGroupDemoCode = `import { Bold, Italic, Underline } from "lucide-react";
-import { ToggleGroup, ToggleGroupItem } from "@ztheme/react";
+import { ToggleGroup, ToggleGroupItem } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

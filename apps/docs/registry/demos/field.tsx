@@ -1,4 +1,4 @@
-import { Field, FieldDescription, FieldGroup, FieldLabel, Input } from "@ztheme/react";
+import { Field, FieldDescription, FieldGroup, FieldLabel, Input } from "@zidniryi/ztheme";
 
 export function FieldDemo() {
   return (
@@ -12,7 +12,7 @@ export function FieldDemo() {
   );
 }
 
-export const fieldDemoCode = `import { Field, FieldDescription, FieldLabel, Input } from "@ztheme/react";
+export const fieldDemoCode = `import { Field, FieldDescription, FieldLabel, Input } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

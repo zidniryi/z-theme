@@ -14,7 +14,7 @@ import {
   CardTitle,
   Progress,
   Switch,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 const principles = [
   { icon: Layers, title: "Simplicity First", body: "Every component removes unnecessary complexity while staying highly functional." },
@@ -62,7 +62,7 @@ export default function Home() {
             </Button>
           </div>
           <code className="mt-4 rounded-lg border border-border bg-muted px-4 py-2 text-sm text-muted-foreground">
-            npm install @ztheme/react
+            npm install @zidniryi/ztheme
           </code>
         </div>
 

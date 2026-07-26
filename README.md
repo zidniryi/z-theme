@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blueviolet.svg)](./LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
-[![npm](https://img.shields.io/npm/v/@ztheme/react?color=7c3aed)](https://www.npmjs.com/package/@ztheme/react)
+[![npm](https://img.shields.io/npm/v/@zidniryi/ztheme?color=7c3aed)](https://www.npmjs.com/package/@zidniryi/ztheme)
 
 ZTheme is a next-generation, open-source design system for modern web and desktop applications — more elegant than Bootstrap, more flexible than Material Design, more customizable than shadcn/ui.
 
@@ -18,30 +18,30 @@ This is a monorepo (pnpm + Turborepo):
 
 | Path | Description |
 | --- | --- |
-| [`packages/react`](./packages/react) | `@ztheme/react` — the component library. Radix UI primitives + Tailwind CSS + CVA. 28 accessible, themeable components. |
+| [`packages/react`](./packages/react) | `@zidniryi/ztheme` — the component library. Radix UI primitives + Tailwind CSS + CVA. 28 accessible, themeable components. |
 | [`apps/docs`](./apps/docs) | The documentation site (Next.js + MDX) with live, interactive component previews. |
 
 ## Installation
 
 ```bash
-npm install @ztheme/react
+npm install @zidniryi/ztheme
 # or
-pnpm add @ztheme/react
+pnpm add @zidniryi/ztheme
 # or
-yarn add @ztheme/react
+yarn add @zidniryi/ztheme
 ```
 
 **1. Add the ZTheme Tailwind preset** in `tailwind.config.ts`:
 
 ```ts
 import type { Config } from "tailwindcss";
-import ztheme from "@ztheme/react/tailwind.preset";
+import ztheme from "@zidniryi/ztheme/tailwind.preset";
 
 export default {
   presets: [ztheme],
   content: [
     "./app/**/*.{ts,tsx}",
-    "./node_modules/@ztheme/react/dist/**/*.{js,mjs}",
+    "./node_modules/@zidniryi/ztheme/dist/**/*.{js,mjs}",
   ],
 } satisfies Config;
 ```
@@ -49,13 +49,13 @@ export default {
 **2. Import the base styles** once, near the root of your app:
 
 ```ts
-import "@ztheme/react/styles.css";
+import "@zidniryi/ztheme/styles.css";
 ```
 
 **3. Use a component:**
 
 ```tsx
-import { Button } from "@ztheme/react";
+import { Button } from "@zidniryi/ztheme";
 
 export function Example() {
   return <Button variant="gradient">Get started</Button>;
@@ -78,14 +78,14 @@ Full guides (theming, dark mode, per-component API/props) live in the [docs site
 ## Developing locally
 
 ```bash
-git clone https://github.com/zidniryi/ztheme.git
-cd ztheme
+git clone https://github.com/zidniryi/z-theme.git
+cd z-theme
 pnpm install
 pnpm dev:docs     # docs site → http://localhost:3000
 pnpm dev:react    # library in watch mode (dist/ rebuilds on change)
 ```
 
-## Publishing a new version of `@ztheme/react`
+## Publishing a new version of `@zidniryi/ztheme`
 
 ```bash
 cd packages/react
@@ -113,4 +113,3 @@ Please be respectful and constructive in issues and PRs — this is a welcoming 
 ## License
 
 [MIT](./LICENSE) © zidniryi — free to use, modify, and distribute, including commercially.
-# z-theme

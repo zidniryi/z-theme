@@ -1,5 +1,5 @@
 import type { Config } from "tailwindcss";
-import ztheme from "@ztheme/react/tailwind.preset";
+import ztheme from "@zidniryi/ztheme/tailwind.preset";
 
 const config: Config = {
   darkMode: ["class"],
@@ -8,7 +8,7 @@ const config: Config = {
     "./app/**/*.{ts,tsx,mdx}",
     "./components/**/*.{ts,tsx}",
     "./registry/**/*.{ts,tsx}",
-    "./node_modules/@ztheme/react/dist/**/*.{js,mjs}",
+    "./node_modules/@zidniryi/ztheme/dist/**/*.{js,mjs}",
   ],
 };
 

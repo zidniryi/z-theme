@@ -1,4 +1,4 @@
-import { Skeleton } from "@ztheme/react";
+import { Skeleton } from "@zidniryi/ztheme";
 
 export function SkeletonDemo() {
   return (
@@ -12,7 +12,7 @@ export function SkeletonDemo() {
   );
 }
 
-export const skeletonDemoCode = `import { Skeleton } from "@ztheme/react";
+export const skeletonDemoCode = `import { Skeleton } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

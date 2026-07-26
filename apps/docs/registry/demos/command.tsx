@@ -15,7 +15,7 @@ import {
   CommandList,
   CommandSeparator,
   CommandShortcut,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function CommandDemo() {
   return (
@@ -57,7 +57,7 @@ export function CommandDemo() {
 export const commandDemoCode = `import {
   Command, CommandEmpty, CommandGroup, CommandInput,
   CommandItem, CommandList, CommandSeparator, CommandShortcut,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function Example() {
   return (

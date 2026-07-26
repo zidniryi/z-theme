@@ -1,4 +1,4 @@
-import { Separator } from "@ztheme/react";
+import { Separator } from "@zidniryi/ztheme";
 
 export function SeparatorDemo() {
   return (
@@ -19,7 +19,7 @@ export function SeparatorDemo() {
   );
 }
 
-export const separatorDemoCode = `import { Separator } from "@ztheme/react";
+export const separatorDemoCode = `import { Separator } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

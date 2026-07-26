@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import { Check, Copy } from "lucide-react";
-import { cn } from "@ztheme/react";
+import { cn } from "@zidniryi/ztheme";
 
 function getText(node: React.ReactNode): string {
   if (typeof node === "string") return node;

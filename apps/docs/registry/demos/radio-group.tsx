@@ -1,4 +1,4 @@
-import { Label, RadioGroup, RadioGroupItem } from "@ztheme/react";
+import { Label, RadioGroup, RadioGroupItem } from "@zidniryi/ztheme";
 
 export function RadioGroupDemo() {
   return (
@@ -15,7 +15,7 @@ export function RadioGroupDemo() {
   );
 }
 
-export const radioGroupDemoCode = `import { Label, RadioGroup, RadioGroupItem } from "@ztheme/react";
+export const radioGroupDemoCode = `import { Label, RadioGroup, RadioGroupItem } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

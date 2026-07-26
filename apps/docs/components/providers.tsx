@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import { ThemeProvider } from "next-themes";
-import { TooltipProvider } from "@ztheme/react";
+import { TooltipProvider } from "@zidniryi/ztheme";
 
 export function Providers({ children }: { children: React.ReactNode }) {
   return (

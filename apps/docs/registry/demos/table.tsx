@@ -1,4 +1,4 @@
-import { Table, TableBody, TableCaption, TableCell, TableHead, TableHeader, TableRow } from "@ztheme/react";
+import { Table, TableBody, TableCaption, TableCell, TableHead, TableHeader, TableRow } from "@zidniryi/ztheme";
 
 const invoices = [
   { invoice: "INV001", status: "Paid", method: "Card", amount: "$250.00" },
@@ -32,7 +32,7 @@ export function TableDemo() {
   );
 }
 
-export const tableDemoCode = `import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@ztheme/react";
+export const tableDemoCode = `import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

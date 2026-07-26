@@ -1,4 +1,4 @@
-import { Checkbox, Label } from "@ztheme/react";
+import { Checkbox, Label } from "@zidniryi/ztheme";
 
 export function LabelDemo() {
   return (
@@ -9,7 +9,7 @@ export function LabelDemo() {
   );
 }
 
-export const labelDemoCode = `import { Checkbox, Label } from "@ztheme/react";
+export const labelDemoCode = `import { Checkbox, Label } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

@@ -1,4 +1,4 @@
-import { Label, Textarea } from "@ztheme/react";
+import { Label, Textarea } from "@zidniryi/ztheme";
 
 export function TextareaDemo() {
   return (
@@ -9,7 +9,7 @@ export function TextareaDemo() {
   );
 }
 
-export const textareaDemoCode = `import { Label, Textarea } from "@ztheme/react";
+export const textareaDemoCode = `import { Label, Textarea } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

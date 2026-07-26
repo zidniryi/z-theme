@@ -12,8 +12,8 @@
     "typecheck": "turbo run typecheck",
     "clean": "turbo run clean && rm -rf node_modules",
     "dev:docs": "pnpm --filter @ztheme/docs dev",
-    "dev:react": "pnpm --filter @ztheme/react dev",
-    "build:react": "pnpm --filter @ztheme/react build"
+    "dev:react": "pnpm --filter @zidniryi/ztheme dev",
+    "build:react": "pnpm --filter @zidniryi/ztheme build"
   },
   "devDependencies": {
     "turbo": "^2.1.3",

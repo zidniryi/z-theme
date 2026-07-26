@@ -4,7 +4,7 @@ export const metadata = {
 
 # Theming
 
-Every ZTheme color, radius, shadow, and gradient is a CSS variable defined once in `@ztheme/react/styles.css`. Retheming the entire library — brand color, corner roundness, elevation — means overriding a handful of variables, not editing component source.
+Every ZTheme color, radius, shadow, and gradient is a CSS variable defined once in `@zidniryi/ztheme/styles.css`. Retheming the entire library — brand color, corner roundness, elevation — means overriding a handful of variables, not editing component source.
 
 ## Tokens
 
@@ -34,10 +34,10 @@ ZTheme's default brand color is intentionally monochrome — a near-black ink in
 
 ## Overriding the brand color
 
-Add your own `:root` block **after** importing `@ztheme/react/styles.css` to override any token:
+Add your own `:root` block **after** importing `@zidniryi/ztheme/styles.css` to override any token:
 
 ```css
-@import "@ztheme/react/styles.css";
+@import "@zidniryi/ztheme/styles.css";
 
 :root {
   --primary: 221 83% 53%; /* swap monochrome ink for a blue accent */

@@ -1,5 +1,5 @@
 import * as React from "react";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@ztheme/react";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@zidniryi/ztheme";
 import { registry } from "../registry";
 import { CodeBlock } from "./code-block";
 

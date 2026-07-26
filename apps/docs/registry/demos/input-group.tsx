@@ -1,5 +1,5 @@
 import { Search } from "lucide-react";
-import { Input, InputGroup, InputGroupAddon } from "@ztheme/react";
+import { Input, InputGroup, InputGroupAddon } from "@zidniryi/ztheme";
 
 export function InputGroupDemo() {
   return (
@@ -13,7 +13,7 @@ export function InputGroupDemo() {
 }
 
 export const inputGroupDemoCode = `import { Search } from "lucide-react";
-import { Input, InputGroup, InputGroupAddon } from "@ztheme/react";
+import { Input, InputGroup, InputGroupAddon } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

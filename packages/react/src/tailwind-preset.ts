@@ -5,7 +5,7 @@ import tailwindcssAnimate from "tailwindcss-animate";
  * ZTheme Tailwind preset.
  * Consuming apps add this to their own `tailwind.config.ts`:
  *
- *   import ztheme from "@ztheme/react/tailwind.preset";
+ *   import ztheme from "@zidniryi/ztheme/tailwind.preset";
  *   export default { presets: [ztheme], content: [...] };
  */
 const preset: Omit<Config, "content"> = {

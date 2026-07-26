@@ -1,4 +1,4 @@
-import { Button, Tooltip, TooltipContent, TooltipTrigger } from "@ztheme/react";
+import { Button, Tooltip, TooltipContent, TooltipTrigger } from "@zidniryi/ztheme";
 
 export function TooltipDemo() {
   return (
@@ -13,7 +13,7 @@ export function TooltipDemo() {
   );
 }
 
-export const tooltipDemoCode = `import { Button, Tooltip, TooltipContent, TooltipTrigger } from "@ztheme/react";
+export const tooltipDemoCode = `import { Button, Tooltip, TooltipContent, TooltipTrigger } from "@zidniryi/ztheme";
 
 // Wrap your app once in <TooltipProvider> (already done in the docs layout).
 export function Example() {

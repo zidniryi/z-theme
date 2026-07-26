@@ -7,10 +7,10 @@ export const metadata = {
 ## 1. Install the package
 
 ```bash
-npm install @ztheme/react
+npm install @zidniryi/ztheme
 ```
 
-`@ztheme/react` has `react` and `react-dom` (>=18) as peer dependencies, and bundles its Radix UI primitives, `class-variance-authority`, `clsx`, `tailwind-merge`, and `lucide-react` as regular dependencies — nothing else to install.
+`@zidniryi/ztheme` has `react` and `react-dom` (>=18) as peer dependencies, and bundles its Radix UI primitives, `class-variance-authority`, `clsx`, `tailwind-merge`, and `lucide-react` as regular dependencies — nothing else to install.
 
 ## 2. Add the Tailwind preset
 
@@ -19,7 +19,7 @@ ZTheme ships as a Tailwind **preset**, so your own `tailwind.config.ts` stays in
 ```ts
 // tailwind.config.ts
 import type { Config } from "tailwindcss";
-import ztheme from "@ztheme/react/tailwind.preset";
+import ztheme from "@zidniryi/ztheme/tailwind.preset";
 
 export default {
   presets: [ztheme],
@@ -27,7 +27,7 @@ export default {
     "./app/**/*.{ts,tsx}",
     "./components/**/*.{ts,tsx}",
     // required — Tailwind needs to scan ZTheme's compiled classnames too
-    "./node_modules/@ztheme/react/dist/**/*.{js,mjs}",
+    "./node_modules/@zidniryi/ztheme/dist/**/*.{js,mjs}",
   ],
 } satisfies Config;
 ```
@@ -37,7 +37,7 @@ export default {
 Import this once, near the root of your app (e.g. your root layout or `_app`):
 
 ```ts
-import "@ztheme/react/styles.css";
+import "@zidniryi/ztheme/styles.css";
 ```
 
 This provides the CSS variable tokens (colors, radius, shadows, gradients) that the Tailwind preset and every component reference — without it, components will render unstyled.
@@ -45,7 +45,7 @@ This provides the CSS variable tokens (colors, radius, shadows, gradients) that 
 ## 4. Use a component
 
 ```tsx
-import { Button } from "@ztheme/react";
+import { Button } from "@zidniryi/ztheme";
 
 export function Example() {
   return <Button variant="gradient">Get started</Button>;

@@ -7,7 +7,7 @@ import {
   DropdownMenuSeparator,
   DropdownMenuShortcut,
   DropdownMenuTrigger,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function DropdownMenuDemo() {
   return (
@@ -36,7 +36,7 @@ export function DropdownMenuDemo() {
 export const dropdownMenuDemoCode = `import {
   Button, DropdownMenu, DropdownMenuContent, DropdownMenuItem,
   DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function Example() {
   return (

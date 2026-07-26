@@ -8,7 +8,7 @@ import {
   DrawerHeader,
   DrawerTitle,
   DrawerTrigger,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function DrawerDemo() {
   return (
@@ -37,7 +37,7 @@ export function DrawerDemo() {
 export const drawerDemoCode = `import {
   Button, Drawer, DrawerClose, DrawerContent, DrawerDescription,
   DrawerFooter, DrawerHeader, DrawerTitle, DrawerTrigger,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function Example() {
   return (

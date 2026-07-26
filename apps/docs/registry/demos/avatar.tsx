@@ -1,4 +1,4 @@
-import { Avatar, AvatarFallback, AvatarImage } from "@ztheme/react";
+import { Avatar, AvatarFallback, AvatarImage } from "@zidniryi/ztheme";
 
 export function AvatarDemo() {
   return (
@@ -14,7 +14,7 @@ export function AvatarDemo() {
   );
 }
 
-export const avatarDemoCode = `import { Avatar, AvatarFallback, AvatarImage } from "@ztheme/react";
+export const avatarDemoCode = `import { Avatar, AvatarFallback, AvatarImage } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

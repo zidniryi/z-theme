@@ -1,4 +1,4 @@
-import { Button, Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@ztheme/react";
+import { Button, Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@zidniryi/ztheme";
 
 export function CardDemo() {
   return (
@@ -27,7 +27,7 @@ export const cardDemoCode = `import {
   CardFooter,
   CardHeader,
   CardTitle,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function Example() {
   return (

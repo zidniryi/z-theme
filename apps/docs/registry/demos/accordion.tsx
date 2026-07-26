@@ -1,4 +1,4 @@
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@ztheme/react";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@zidniryi/ztheme";
 
 export function AccordionDemo() {
   return (
@@ -19,7 +19,7 @@ export function AccordionDemo() {
   );
 }
 
-export const accordionDemoCode = `import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@ztheme/react";
+export const accordionDemoCode = `import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

@@ -1,4 +1,4 @@
-import { Badge } from "@ztheme/react";
+import { Badge } from "@zidniryi/ztheme";
 
 export function BadgeDemo() {
   return (
@@ -13,7 +13,7 @@ export function BadgeDemo() {
   );
 }
 
-export const badgeDemoCode = `import { Badge } from "@ztheme/react";
+export const badgeDemoCode = `import { Badge } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

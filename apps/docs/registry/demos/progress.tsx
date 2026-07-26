@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { Progress } from "@ztheme/react";
+import { Progress } from "@zidniryi/ztheme";
 
 export function ProgressDemo() {
   const [progress, setProgress] = React.useState(20);
@@ -14,7 +14,7 @@ export function ProgressDemo() {
   return <Progress value={progress} className="w-[280px]" />;
 }
 
-export const progressDemoCode = `import { Progress } from "@ztheme/react";
+export const progressDemoCode = `import { Progress } from "@zidniryi/ztheme";
 
 export function Example() {
   return <Progress value={68} className="w-[280px]" />;

@@ -1,4 +1,4 @@
-import { Shimmer } from "@ztheme/react";
+import { Shimmer } from "@zidniryi/ztheme";
 
 export function ShimmerDemo() {
   return (
@@ -12,7 +12,7 @@ export function ShimmerDemo() {
   );
 }
 
-export const shimmerDemoCode = `import { Shimmer } from "@ztheme/react";
+export const shimmerDemoCode = `import { Shimmer } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

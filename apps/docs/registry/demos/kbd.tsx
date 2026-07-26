@@ -1,4 +1,4 @@
-import { Kbd, KbdGroup } from "@ztheme/react";
+import { Kbd, KbdGroup } from "@zidniryi/ztheme";
 
 export function KbdDemo() {
   return (
@@ -9,7 +9,7 @@ export function KbdDemo() {
   );
 }
 
-export const kbdDemoCode = `import { Kbd, KbdGroup } from "@ztheme/react";
+export const kbdDemoCode = `import { Kbd, KbdGroup } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

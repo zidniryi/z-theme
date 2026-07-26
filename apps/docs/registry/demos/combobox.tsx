@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { Combobox } from "@ztheme/react";
+import { Combobox } from "@zidniryi/ztheme";
 
 const frameworks = [
   { value: "next", label: "Next.js" },
@@ -15,7 +15,7 @@ export function ComboboxDemo() {
   return <Combobox options={frameworks} value={value} onValueChange={setValue} placeholder="Select framework..." />;
 }
 
-export const comboboxDemoCode = `import { Combobox } from "@ztheme/react";
+export const comboboxDemoCode = `import { Combobox } from "@zidniryi/ztheme";
 
 const frameworks = [
   { value: "next", label: "Next.js" },

@@ -1,4 +1,4 @@
-import { Label, Switch } from "@ztheme/react";
+import { Label, Switch } from "@zidniryi/ztheme";
 
 export function SwitchDemo() {
   return (
@@ -9,7 +9,7 @@ export function SwitchDemo() {
   );
 }
 
-export const switchDemoCode = `import { Label, Switch } from "@ztheme/react";
+export const switchDemoCode = `import { Label, Switch } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

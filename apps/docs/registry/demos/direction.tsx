@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { Button, DirectionProvider, Tabs, TabsContent, TabsList, TabsTrigger } from "@ztheme/react";
+import { Button, DirectionProvider, Tabs, TabsContent, TabsList, TabsTrigger } from "@zidniryi/ztheme";
 
 export function DirectionDemo() {
   const [dir, setDir] = React.useState<"ltr" | "rtl">("ltr");
@@ -29,7 +29,7 @@ export function DirectionDemo() {
   );
 }
 
-export const directionDemoCode = `import { DirectionProvider } from "@ztheme/react";
+export const directionDemoCode = `import { DirectionProvider } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

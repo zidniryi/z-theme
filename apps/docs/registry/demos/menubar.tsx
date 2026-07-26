@@ -6,7 +6,7 @@ import {
   MenubarSeparator,
   MenubarShortcut,
   MenubarTrigger,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function MenubarDemo() {
   return (
@@ -43,7 +43,7 @@ export function MenubarDemo() {
 
 export const menubarDemoCode = `import {
   Menubar, MenubarContent, MenubarItem, MenubarMenu, MenubarTrigger,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function Example() {
   return (

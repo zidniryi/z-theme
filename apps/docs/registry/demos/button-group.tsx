@@ -1,4 +1,4 @@
-import { Button, ButtonGroup } from "@ztheme/react";
+import { Button, ButtonGroup } from "@zidniryi/ztheme";
 
 export function ButtonGroupDemo() {
   return (
@@ -10,7 +10,7 @@ export function ButtonGroupDemo() {
   );
 }
 
-export const buttonGroupDemoCode = `import { Button, ButtonGroup } from "@ztheme/react";
+export const buttonGroupDemoCode = `import { Button, ButtonGroup } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

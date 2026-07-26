@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { cn } from "@ztheme/react";
+import { cn } from "@zidniryi/ztheme";
 import { docsNav } from "../config/docs";
 
 export function Sidebar() {

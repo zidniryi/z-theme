@@ -1,5 +1,5 @@
-import { Button, Label, Popover, PopoverContent, PopoverTrigger } from "@ztheme/react";
-import { Input } from "@ztheme/react";
+import { Button, Label, Popover, PopoverContent, PopoverTrigger } from "@zidniryi/ztheme";
+import { Input } from "@zidniryi/ztheme";
 
 export function PopoverDemo() {
   return (
@@ -21,7 +21,7 @@ export function PopoverDemo() {
   );
 }
 
-export const popoverDemoCode = `import { Button, Input, Label, Popover, PopoverContent, PopoverTrigger } from "@ztheme/react";
+export const popoverDemoCode = `import { Button, Input, Label, Popover, PopoverContent, PopoverTrigger } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

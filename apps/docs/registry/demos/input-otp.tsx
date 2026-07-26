@@ -1,4 +1,4 @@
-import { InputOTP, InputOTPGroup, InputOTPSeparator, InputOTPSlot } from "@ztheme/react";
+import { InputOTP, InputOTPGroup, InputOTPSeparator, InputOTPSlot } from "@zidniryi/ztheme";
 
 export function InputOTPDemo() {
   return (
@@ -18,7 +18,7 @@ export function InputOTPDemo() {
   );
 }
 
-export const inputOTPDemoCode = `import { InputOTP, InputOTPGroup, InputOTPSlot } from "@ztheme/react";
+export const inputOTPDemoCode = `import { InputOTP, InputOTPGroup, InputOTPSlot } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

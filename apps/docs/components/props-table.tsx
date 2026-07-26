@@ -1,4 +1,4 @@
-import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@ztheme/react";
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@zidniryi/ztheme";
 
 export interface PropRow {
   prop: string;

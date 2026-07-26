@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, Toaster, useToast } from "@ztheme/react";
+import { Button, Toaster, useToast } from "@zidniryi/ztheme";
 
 export function ToastDemo() {
   const { toast } = useToast();
@@ -23,7 +23,7 @@ export function ToastDemo() {
   );
 }
 
-export const toastDemoCode = `import { Button, Toaster, useToast } from "@ztheme/react";
+export const toastDemoCode = `import { Button, Toaster, useToast } from "@zidniryi/ztheme";
 
 export function Example() {
   const { toast } = useToast();

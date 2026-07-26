@@ -1,4 +1,4 @@
-import { AspectRatio } from "@ztheme/react";
+import { AspectRatio } from "@zidniryi/ztheme";
 
 export function AspectRatioDemo() {
   return (
@@ -12,7 +12,7 @@ export function AspectRatioDemo() {
   );
 }
 
-export const aspectRatioDemoCode = `import { AspectRatio } from "@ztheme/react";
+export const aspectRatioDemoCode = `import { AspectRatio } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

@@ -1,4 +1,4 @@
-import { Input, Label } from "@ztheme/react";
+import { Input, Label } from "@zidniryi/ztheme";
 
 export function InputDemo() {
   return (
@@ -9,7 +9,7 @@ export function InputDemo() {
   );
 }
 
-export const inputDemoCode = `import { Input, Label } from "@ztheme/react";
+export const inputDemoCode = `import { Input, Label } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

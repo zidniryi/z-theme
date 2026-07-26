@@ -1,5 +1,5 @@
 import { Bold } from "lucide-react";
-import { Toggle } from "@ztheme/react";
+import { Toggle } from "@zidniryi/ztheme";
 
 export function ToggleDemo() {
   return (
@@ -10,7 +10,7 @@ export function ToggleDemo() {
 }
 
 export const toggleDemoCode = `import { Bold } from "lucide-react";
-import { Toggle } from "@ztheme/react";
+import { Toggle } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

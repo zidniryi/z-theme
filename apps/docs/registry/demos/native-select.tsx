@@ -1,4 +1,4 @@
-import { NativeSelect } from "@ztheme/react";
+import { NativeSelect } from "@zidniryi/ztheme";
 
 export function NativeSelectDemo() {
   return (
@@ -13,7 +13,7 @@ export function NativeSelectDemo() {
   );
 }
 
-export const nativeSelectDemoCode = `import { NativeSelect } from "@ztheme/react";
+export const nativeSelectDemoCode = `import { NativeSelect } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

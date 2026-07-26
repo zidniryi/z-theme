@@ -1,4 +1,4 @@
-import { ScrollArea, Separator } from "@ztheme/react";
+import { ScrollArea, Separator } from "@zidniryi/ztheme";
 
 const tags = Array.from({ length: 30 }, (_, i) => `component-${i + 1}`);
 
@@ -18,7 +18,7 @@ export function ScrollAreaDemo() {
   );
 }
 
-export const scrollAreaDemoCode = `import { ScrollArea } from "@ztheme/react";
+export const scrollAreaDemoCode = `import { ScrollArea } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

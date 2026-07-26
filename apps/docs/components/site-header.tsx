@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Github } from "lucide-react";
-import { Button } from "@ztheme/react";
+import { Button } from "@zidniryi/ztheme";
 import { LogoMark } from "./logo-mark";
 import { ModeToggle } from "./mode-toggle";
 

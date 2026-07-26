@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import { ChevronsUpDown } from "lucide-react";
-import { Button, Collapsible, CollapsibleContent, CollapsibleTrigger } from "@ztheme/react";
+import { Button, Collapsible, CollapsibleContent, CollapsibleTrigger } from "@zidniryi/ztheme";
 
 export function CollapsibleDemo() {
   const [open, setOpen] = React.useState(false);
@@ -17,7 +17,7 @@ export function CollapsibleDemo() {
           </Button>
         </CollapsibleTrigger>
       </div>
-      <div className="rounded-lg border border-border px-4 py-2 text-sm shadow-sm">@ztheme/react</div>
+      <div className="rounded-lg border border-border px-4 py-2 text-sm shadow-sm">@zidniryi/ztheme</div>
       <CollapsibleContent className="space-y-2">
         <div className="rounded-lg border border-border px-4 py-2 text-sm shadow-sm">@radix-ui/primitives</div>
         <div className="rounded-lg border border-border px-4 py-2 text-sm shadow-sm">@ztheme/docs</div>
@@ -26,7 +26,7 @@ export function CollapsibleDemo() {
   );
 }
 
-export const collapsibleDemoCode = `import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@ztheme/react";
+export const collapsibleDemoCode = `import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

@@ -1,4 +1,4 @@
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@ztheme/react";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@zidniryi/ztheme";
 
 export function TabsDemo() {
   return (
@@ -17,7 +17,7 @@ export function TabsDemo() {
   );
 }
 
-export const tabsDemoCode = `import { Tabs, TabsContent, TabsList, TabsTrigger } from "@ztheme/react";
+export const tabsDemoCode = `import { Tabs, TabsContent, TabsList, TabsTrigger } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

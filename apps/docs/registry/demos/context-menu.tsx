@@ -5,7 +5,7 @@ import {
   ContextMenuSeparator,
   ContextMenuShortcut,
   ContextMenuTrigger,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function ContextMenuDemo() {
   return (
@@ -32,7 +32,7 @@ export function ContextMenuDemo() {
 
 export const contextMenuDemoCode = `import {
   ContextMenu, ContextMenuContent, ContextMenuItem, ContextMenuTrigger,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function Example() {
   return (

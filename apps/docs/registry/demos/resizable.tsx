@@ -1,4 +1,4 @@
-import { ResizableHandle, ResizablePanel, ResizablePanelGroup } from "@ztheme/react";
+import { ResizableHandle, ResizablePanel, ResizablePanelGroup } from "@zidniryi/ztheme";
 
 export function ResizableDemo() {
   return (
@@ -17,7 +17,7 @@ export function ResizableDemo() {
   );
 }
 
-export const resizableDemoCode = `import { ResizableHandle, ResizablePanel, ResizablePanelGroup } from "@ztheme/react";
+export const resizableDemoCode = `import { ResizableHandle, ResizablePanel, ResizablePanelGroup } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

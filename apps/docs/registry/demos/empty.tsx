@@ -1,5 +1,5 @@
 import { Inbox } from "lucide-react";
-import { Button, Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@ztheme/react";
+import { Button, Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@zidniryi/ztheme";
 
 export function EmptyDemo() {
   return (
@@ -21,7 +21,7 @@ export function EmptyDemo() {
 }
 
 export const emptyDemoCode = `import { Inbox } from "lucide-react";
-import { Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@ztheme/react";
+import { Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

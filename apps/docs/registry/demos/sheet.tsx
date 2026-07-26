@@ -10,7 +10,7 @@ import {
   SheetHeader,
   SheetTitle,
   SheetTrigger,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function SheetDemo() {
   return (
@@ -40,7 +40,7 @@ export function SheetDemo() {
 export const sheetDemoCode = `import {
   Button, Sheet, SheetClose, SheetContent, SheetDescription,
   SheetFooter, SheetHeader, SheetTitle, SheetTrigger,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function Example() {
   return (

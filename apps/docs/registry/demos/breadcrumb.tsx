@@ -5,7 +5,7 @@ import {
   BreadcrumbList,
   BreadcrumbPage,
   BreadcrumbSeparator,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function BreadcrumbDemo() {
   return (
@@ -30,7 +30,7 @@ export function BreadcrumbDemo() {
 export const breadcrumbDemoCode = `import {
   Breadcrumb, BreadcrumbItem, BreadcrumbLink,
   BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function Example() {
   return (

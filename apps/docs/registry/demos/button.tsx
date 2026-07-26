@@ -1,4 +1,4 @@
-import { Button } from "@ztheme/react";
+import { Button } from "@zidniryi/ztheme";
 
 export function ButtonDemo() {
   return (
@@ -13,7 +13,7 @@ export function ButtonDemo() {
   );
 }
 
-export const buttonDemoCode = `import { Button } from "@ztheme/react";
+export const buttonDemoCode = `import { Button } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

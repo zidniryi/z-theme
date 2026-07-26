@@ -1,4 +1,4 @@
-import { Avatar, AvatarFallback, AvatarImage, Button, HoverCard, HoverCardContent, HoverCardTrigger } from "@ztheme/react";
+import { Avatar, AvatarFallback, AvatarImage, Button, HoverCard, HoverCardContent, HoverCardTrigger } from "@zidniryi/ztheme";
 
 export function HoverCardDemo() {
   return (
@@ -22,7 +22,7 @@ export function HoverCardDemo() {
   );
 }
 
-export const hoverCardDemoCode = `import { HoverCard, HoverCardContent, HoverCardTrigger } from "@ztheme/react";
+export const hoverCardDemoCode = `import { HoverCard, HoverCardContent, HoverCardTrigger } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

@@ -1,5 +1,5 @@
 import { Terminal } from "lucide-react";
-import { Alert, AlertDescription, AlertTitle } from "@ztheme/react";
+import { Alert, AlertDescription, AlertTitle } from "@zidniryi/ztheme";
 
 export function AlertDemo() {
   return (
@@ -12,7 +12,7 @@ export function AlertDemo() {
 }
 
 export const alertDemoCode = `import { Terminal } from "lucide-react";
-import { Alert, AlertDescription, AlertTitle } from "@ztheme/react";
+import { Alert, AlertDescription, AlertTitle } from "@zidniryi/ztheme";
 
 export function Example() {
   return (

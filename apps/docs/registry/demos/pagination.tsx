@@ -6,7 +6,7 @@ import {
   PaginationLink,
   PaginationNext,
   PaginationPrevious,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function PaginationDemo() {
   return (
@@ -40,7 +40,7 @@ export function PaginationDemo() {
 export const paginationDemoCode = `import {
   Pagination, PaginationContent, PaginationItem,
   PaginationLink, PaginationNext, PaginationPrevious,
-} from "@ztheme/react";
+} from "@zidniryi/ztheme";
 
 export function Example() {
   return (

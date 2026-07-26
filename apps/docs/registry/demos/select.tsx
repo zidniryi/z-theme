@@ -1,4 +1,4 @@
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@ztheme/react";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@zidniryi/ztheme";
 
 export function SelectDemo() {
   return (
@@ -16,7 +16,7 @@ export function SelectDemo() {
   );
 }
 
-export const selectDemoCode = `import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@ztheme/react";
+export const selectDemoCode = `import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@zidniryi/ztheme";
 
 export function Example() {
   return (
