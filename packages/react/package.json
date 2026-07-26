@@ -1,6 +1,6 @@
 {
   "name": "@ztheme/react",
-  "version": "0.1.0",
+  "version": "0.0.1",
   "description": "ZTheme — a premium, accessible React component library. Beautiful by default. Powerful by design.",
   "keywords": [
     "ztheme",
@@ -15,11 +15,11 @@
   ],
   "license": "MIT",
   "author": "zidniryi",
-  "homepage": "https://github.com/zidniryi/ztheme#readme",
-  "bugs": "https://github.com/zidniryi/ztheme/issues",
+  "homepage": "https://github.com/zidniryi/z-theme#readme",
+  "bugs": "https://github.com/zidniryi/z-theme/issues",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zidniryi/ztheme.git",
+    "url": "git+https://github.com/zidniryi/z-theme.git",
     "directory": "packages/react"
   },
   "type": "module",
